@@ -1,0 +1,1 @@
+We use the query parameter lang to specify the current language, by default the server will fallback to EN
